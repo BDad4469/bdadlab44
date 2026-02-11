@@ -1,7 +1,7 @@
 services:
   configurator:
     environment:
-      PROJECT_CLONE_URL: https://github.com/${REPO_OWNER}/${REPO_NAME}
+      PROJECT_CLONE_URL: https://github.com/BDad4469/bdadlab44
 
   # workspace:
   #   # Override the default image if desired
